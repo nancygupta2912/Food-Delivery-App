@@ -8,10 +8,7 @@ const Footer = () => {
         <div className="footer-content-left">
           <img src={assets.logo} alt="" />
           <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente
-            error ullam accusantium at laboriosam ab, id tenetur doloribus, quis
-            eum non illo, consequuntur nam accusamus eos. Voluptatem, eos! Sed,
-            voluptatibus?
+           Cravings don't wait — and neither do we. Tomato serves up hot meals, cool treats, and fast delivery, all with a click.
           </p>
           <div className="footer-social-icons">
             <img src={assets.facebook_icon} alt="" />
@@ -45,3 +42,4 @@ const Footer = () => {
 };
 
 export default Footer;
+
